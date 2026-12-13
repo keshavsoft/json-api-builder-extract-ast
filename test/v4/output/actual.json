@@ -1,0 +1,17 @@
+{
+  "api": {
+    "routes.js": "routesJson",
+    "v1": {
+      "clinics": {
+        "end-points.js": "endPointsJson",
+        "handlers": {
+          "create.js": "handlersCreateJson",
+          "dataStore.js": "handlersDataStoreJson",
+          "list.js": "handlersListJson"
+        }
+      },
+      "routes.js": "routesJson"
+    }
+  },
+  "app.js": "appJson"
+}

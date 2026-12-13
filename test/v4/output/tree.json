@@ -1,0 +1,12 @@
+{
+  "api": {
+    "routes.js": "routesJson",
+    "v1": {
+      "clinics": {
+        "end-points.js": "endPointsJson"
+      },
+      "routes.js": "routesJson"
+    }
+  },
+  "app.js": "appJson"
+}
