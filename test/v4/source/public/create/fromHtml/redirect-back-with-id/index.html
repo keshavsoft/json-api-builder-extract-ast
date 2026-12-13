@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From HTML — Redirect Back with Created ID</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; }
+        #submit-result { white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
+</head>
+
+<body>
+    <main class="container py-4">
+        <div class="mb-3">
+            <a class="btn btn-sm btn-outline-secondary" href="../">← From HTML Menu</a>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h1 class="h5 mb-0">Save &amp; Redirect Back with ID (303)</h1>
+                <small class="text-muted">Posts to <code>POST /api/v1/clinics/save-redirect/back-with-id</code>; redirects with <code>?saved=1&amp;id=...</code>.</small>
+            </div>
+            <div class="card-body">
+                <form id="clinic-form" action="/api/v1/clinics/save-redirect/back-with-id" method="POST" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="patientName" class="form-label">patientName</label>
+                        <input type="text" class="form-control" id="patientName" name="patientName" placeholder="Enter patientName..." required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mobile" class="form-label">mobile</label>
+                        <input type="text" class="form-control" id="mobile" name="mobile" placeholder="Enter mobile...">
+                    </div>
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="reset" class="btn btn-outline-secondary">Reset</button>
+                        <button type="submit" class="btn btn-secondary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <pre id="submit-result" class="mt-3 p-3 bg-white border rounded">Ready (POST /api/v1/clinics/save-redirect/back-with-id)</pre>
+    </main>
+
+    <script type="module" src="./index.js"></script>
+</body>
+
+</html>

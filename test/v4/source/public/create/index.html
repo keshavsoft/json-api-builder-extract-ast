@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinics — Frontend Form Modes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; }
+        .menu-card { transition: transform .15s ease, box-shadow .15s ease; }
+        .menu-card:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08); }
+    </style>
+</head>
+
+<body>
+    <main class="container py-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+            <div>
+                <h1 class="h3 mb-1">Create — Choose Your Approach</h1>
+                <p class="text-muted mb-0">Zero-JS static HTML forms vs custom JavaScript-driven forms.</p>
+            </div>
+            <div class="d-flex gap-2">
+                <a class="btn btn-outline-secondary" href="../">&larr; Home</a>
+                <a class="btn btn-outline-primary" href="../show/">Show Table</a>
+                <a class="btn btn-outline-dark" href="/api/v1/clinics" target="_blank" rel="noopener">View Saved JSON</a>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h5 mb-2">From HTML (<code>/fromHtml/</code>)</h2>
+                        <p class="text-muted small flex-grow-1">Static HTML <code>&lt;form&gt;</code> pages paired 1-to-1 with every single-task direct save and <code>303</code> redirect endpoint.</p>
+                        <a class="btn btn-primary align-self-start" href="./fromHtml/">Open fromHtml Menu</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h5 mb-2">From JS (<code>/fromJs/</code>)</h2>
+                        <p class="text-muted small flex-grow-1">Forms dynamically built in the browser from JSON schema via <code>json-to-dom-form</code>.</p>
+                        <a class="btn btn-outline-primary align-self-start" href="./fromJs/">Open fromJs Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

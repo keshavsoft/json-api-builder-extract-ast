@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreateAndShow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #f4f6f9;
+        }
+
+        .sample-panel {
+            background: #fff;
+            border: 1px solid #dee2e6;
+            border-radius: .65rem;
+            padding: 1.25rem;
+            height: 100%;
+        }
+
+        .sample-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        #submit-result {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container-fluid py-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+            <div>
+                <span class="badge text-bg-primary mb-1">100% JS · Live Server State</span>
+                <h1 class="h4 mb-0">CreateAndShow — Single-Page Server Loop</h1>
+                <small class="text-muted">Form submits via <code>POST /api/v1/clinics/save/json</code>, then table
+                    refreshes via <code>GET /api/v1/clinics</code>.</small>
+            </div>
+            <div class="d-flex gap-2">
+                <a class="btn btn-sm btn-outline-secondary" href="/">&larr; Home</a>
+                <a class="btn btn-sm btn-outline-success" href="/create/fromHtml/redirect-to-show/">Compare Zero-JS
+                    Loop</a>
+                <a class="btn btn-sm btn-outline-dark" href="/api/v1/clinics" target="_blank" rel="noopener">Raw
+                    JSON</a>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <section class="col-lg-5">
+                <div class="sample-panel">
+                    <h2 class="sample-title">01 &middot; Data Entry Form (POST)</h2>
+                    <div id="form-container"></div>
+                </div>
+            </section>
+            <section class="col-lg-7">
+                <div class="sample-panel">
+                    <h2 class="sample-title">02 &middot; Live Server Table (GET)</h2>
+                    <div id="table-container"></div>
+                </div>
+            </section>
+        </div>
+
+        <section class="sample-panel mt-4">
+            <h2 class="sample-title">03 &middot; Last saved record from server</h2>
+            <pre id="submit-result" class="mb-0 text-success">Loaded live records from server.</pre>
+        </section>
+
+        <section class="sample-panel mt-4">
+            <h2 class="sample-title">04 &middot; Server record count</h2>
+            <p class="mb-0">Records in <code>data/clinics.json</code>: <strong id="record-count">0</strong></p>
+        </section>
+    </main>
+
+    <script type="module" src="https://keshavsoft.github.io/json-to-dom-table/dist/v21/min.js"></script>
+    <script type="module" src="https://keshavsoft.github.io/json-to-dom-form/dist/v13/min.js"></script>
+    <script type="module" src="./index.js"></script>
+</body>
+
+</html>

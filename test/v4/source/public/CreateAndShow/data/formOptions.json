@@ -1,0 +1,12 @@
+{
+    "head": {
+        "title": "Add a new item",
+        "subtitle": "Submits via POST and refreshes the live table via GET."
+    },
+    "foot": {
+        "buttons": [
+            { "id": "btn-cancel", "name": "cancel", "label": "Reset", "type": "button", "class": "btn btn-outline-secondary" },
+            { "id": "btn-submit", "name": "submit", "label": "Submit", "type": "button", "class": "btn btn-primary" }
+        ]
+    }
+}
