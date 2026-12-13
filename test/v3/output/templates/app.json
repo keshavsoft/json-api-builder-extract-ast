@@ -1,0 +1,489 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "name": "serve"
+          },
+          "local": {
+            "type": "Identifier",
+            "name": "serve"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "@hono/node-server",
+        "raw": "\"@hono/node-server\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "name": "pathToFileURL"
+          },
+          "local": {
+            "type": "Identifier",
+            "name": "pathToFileURL"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "node:url",
+        "raw": "\"node:url\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "local": {
+            "type": "Identifier",
+            "name": "path"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "node:path",
+        "raw": "\"node:path\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "local": {
+            "type": "Identifier",
+            "name": "apiRoutes"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "./api/routes.js",
+        "raw": "\"./api/routes.js\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "name": "Hono"
+          },
+          "local": {
+            "type": "Identifier",
+            "name": "Hono"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "hono",
+        "raw": "\"hono\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "name": "serveStatic"
+          },
+          "local": {
+            "type": "Identifier",
+            "name": "serveStatic"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "@hono/node-server/serve-static",
+        "raw": "'@hono/node-server/serve-static'"
+      },
+      "attributes": []
+    },
+    {
+      "type": "VariableDeclaration",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "input"
+          },
+          "init": {
+            "type": "ObjectExpression",
+            "properties": [
+              {
+                "type": "Property",
+                "method": false,
+                "shorthand": false,
+                "computed": false,
+                "key": {
+                  "type": "Identifier",
+                  "name": "dataRoot"
+                },
+                "value": {
+                  "type": "Literal",
+                  "value": "./data",
+                  "raw": "\"./data\""
+                },
+                "kind": "init"
+              }
+            ]
+          }
+        }
+      ],
+      "kind": "const"
+    },
+    {
+      "type": "VariableDeclaration",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "app"
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "Hono"
+            },
+            "arguments": []
+          }
+        }
+      ],
+      "kind": "const"
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "app"
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "use"
+          },
+          "computed": false,
+          "optional": false
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "/*",
+            "raw": "'/*'"
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "serveStatic"
+            },
+            "arguments": [
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "key": {
+                      "type": "Identifier",
+                      "name": "root"
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "./public",
+                      "raw": "'./public'"
+                    },
+                    "kind": "init"
+                  }
+                ]
+              }
+            ],
+            "optional": false
+          }
+        ],
+        "optional": false
+      }
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "app"
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "route"
+          },
+          "computed": false,
+          "optional": false
+        },
+        "arguments": [
+          {
+            "type": "Literal",
+            "value": "/api",
+            "raw": "\"/api\""
+          },
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "apiRoutes"
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "input"
+              }
+            ],
+            "optional": false
+          }
+        ],
+        "optional": false
+      }
+    },
+    {
+      "type": "ExportDefaultDeclaration",
+      "declaration": {
+        "type": "Identifier",
+        "name": "app"
+      }
+    },
+    {
+      "type": "ExportNamedDeclaration",
+      "declaration": {
+        "type": "FunctionDeclaration",
+        "id": {
+          "type": "Identifier",
+          "name": "startServer"
+        },
+        "expression": false,
+        "generator": false,
+        "async": false,
+        "params": [
+          {
+            "type": "AssignmentPattern",
+            "left": {
+              "type": "Identifier",
+              "name": "port"
+            },
+            "right": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "Identifier",
+                "name": "Number"
+              },
+              "arguments": [
+                {
+                  "type": "LogicalExpression",
+                  "left": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "process"
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "env"
+                      },
+                      "computed": false,
+                      "optional": false
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "PORT"
+                    },
+                    "computed": false,
+                    "optional": false
+                  },
+                  "operator": "??",
+                  "right": {
+                    "type": "Literal",
+                    "value": 3000,
+                    "raw": "3000"
+                  }
+                }
+              ],
+              "optional": false
+            }
+          }
+        ],
+        "body": {
+          "type": "BlockStatement",
+          "body": [
+            {
+              "type": "ReturnStatement",
+              "argument": {
+                "type": "CallExpression",
+                "callee": {
+                  "type": "Identifier",
+                  "name": "serve"
+                },
+                "arguments": [
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "key": {
+                          "type": "Identifier",
+                          "name": "fetch"
+                        },
+                        "value": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "app"
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "fetch"
+                          },
+                          "computed": false,
+                          "optional": false
+                        },
+                        "kind": "init"
+                      },
+                      {
+                        "type": "Property",
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "key": {
+                          "type": "Identifier",
+                          "name": "port"
+                        },
+                        "value": {
+                          "type": "Identifier",
+                          "name": "port"
+                        },
+                        "kind": "init"
+                      },
+                      {
+                        "type": "Property",
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "key": {
+                          "type": "Identifier",
+                          "name": "hostname"
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": "0.0.0.0",
+                          "raw": "\"0.0.0.0\""
+                        },
+                        "kind": "init"
+                      }
+                    ]
+                  }
+                ],
+                "optional": false
+              }
+            }
+          ]
+        }
+      },
+      "specifiers": [],
+      "source": null,
+      "attributes": []
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "startServer"
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "Identifier",
+              "name": "Number"
+            },
+            "arguments": [
+              {
+                "type": "LogicalExpression",
+                "left": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "process"
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "env"
+                    },
+                    "computed": false,
+                    "optional": false
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "PORT"
+                  },
+                  "computed": false,
+                  "optional": false
+                },
+                "operator": "??",
+                "right": {
+                  "type": "Literal",
+                  "value": 3000,
+                  "raw": "3000"
+                }
+              }
+            ],
+            "optional": false
+          }
+        ],
+        "optional": false
+      }
+    }
+  ],
+  "sourceType": "module"
+}

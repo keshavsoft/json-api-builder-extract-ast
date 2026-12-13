@@ -1,0 +1,41 @@
+{
+  "api": {
+    "routes.js": "routesJson",
+    "v1": {
+      "clinics": {
+        "end-points.js": "endPointsJson",
+        "handlers": {
+          "create.js": "handlersCreateJson",
+          "createFromForm.js": "handlersCreateFromFormJson",
+          "dataStore.js": "handlersDataStoreJson",
+          "delete.js": "handlersDeleteJson",
+          "list.js": "handlersListJson",
+          "read.js": "handlersReadJson",
+          "update.js": "handlersUpdateJson"
+        },
+        "save": {
+          "formdata.js": "saveFormdataJson",
+          "html-response.js": "saveHtmlResponseJson",
+          "json.js": "saveJsonJson",
+          "native.js": "saveNativeJson",
+          "no-content.js": "saveNoContentJson",
+          "routes.js": "saveRoutesJson",
+          "urlencoded.js": "saveUrlencodedJson"
+        },
+        "save-redirect": {
+          "back-to-referer.js": "saveRedirectBackToRefererJson",
+          "back-with-id.js": "saveRedirectBackWithIdJson",
+          "refererPath.js": "saveRedirectRefererPathJson",
+          "routes.js": "saveRedirectRoutesJson",
+          "to-created-item.js": "saveRedirectToCreatedItemJson",
+          "to-fixed-page.js": "saveRedirectToFixedPageJson",
+          "to-list.js": "saveRedirectToListJson",
+          "to-show.js": "saveRedirectToShowJson",
+          "with-validation.js": "saveRedirectWithValidationJson"
+        }
+      },
+      "routes.js": "routesJson"
+    }
+  },
+  "app.js": "appJson"
+}
