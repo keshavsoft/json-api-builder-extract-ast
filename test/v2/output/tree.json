@@ -1,0 +1,41 @@
+{
+  "api": {
+    "routes.js": null,
+    "v1": {
+      "clinics": {
+        "end-points.js": null,
+        "handlers": {
+          "create.js": null,
+          "createFromForm.js": null,
+          "dataStore.js": null,
+          "delete.js": null,
+          "list.js": null,
+          "read.js": null,
+          "update.js": null
+        },
+        "save": {
+          "formdata.js": null,
+          "html-response.js": null,
+          "json.js": null,
+          "native.js": null,
+          "no-content.js": null,
+          "routes.js": null,
+          "urlencoded.js": null
+        },
+        "save-redirect": {
+          "back-to-referer.js": null,
+          "back-with-id.js": null,
+          "refererPath.js": null,
+          "routes.js": null,
+          "to-created-item.js": null,
+          "to-fixed-page.js": null,
+          "to-list.js": null,
+          "to-show.js": null,
+          "with-validation.js": null
+        }
+      },
+      "routes.js": null
+    }
+  },
+  "app.js": null
+}
