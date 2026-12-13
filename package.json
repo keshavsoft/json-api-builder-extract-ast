@@ -1,0 +1,28 @@
+{
+  "name": "json-api-builder-extract-ast",
+  "version": "1.0.0",
+  "description": "Reverse-extract backend AST templates and tree.json from a generated output folder.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./v1": "./src/v1/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "acorn": "^8.19.0",
+    "astring": "^1.9.0"
+  },
+  "license": "MIT",
+  "author": "KeshavSoft"
+}

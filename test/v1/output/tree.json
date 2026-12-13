@@ -1,0 +1,40 @@
+{
+  "api": {
+    "routes.js": "routesJson",
+    "v1": {
+      "clinics": {
+        "end-points.js": "endPointsJson",
+        "handlers": {
+          "create.js": "apiV1ClinicsHandlersCreateJson",
+          "createFromForm.js": "apiV1ClinicsHandlersCreateFromFormJson",
+          "dataStore.js": "apiV1ClinicsHandlersDataStoreJson",
+          "delete.js": "apiV1ClinicsHandlersDeleteJson",
+          "list.js": "apiV1ClinicsHandlersListJson",
+          "read.js": "apiV1ClinicsHandlersReadJson",
+          "update.js": "apiV1ClinicsHandlersUpdateJson"
+        },
+        "save": {
+          "formdata.js": "apiV1ClinicsSaveFormdataJson",
+          "html-response.js": "apiV1ClinicsSaveHtmlResponseJson",
+          "json.js": "apiV1ClinicsSaveJsonJson",
+          "native.js": "apiV1ClinicsSaveNativeJson",
+          "no-content.js": "apiV1ClinicsSaveNoContentJson",
+          "routes.js": "apiV1ClinicsSaveRoutesJson",
+          "urlencoded.js": "apiV1ClinicsSaveUrlencodedJson"
+        },
+        "save-redirect": {
+          "back-to-referer.js": "apiV1ClinicsSaveRedirectBackToRefererJson",
+          "back-with-id.js": "apiV1ClinicsSaveRedirectBackWithIdJson",
+          "refererPath.js": "apiV1ClinicsSaveRedirectRefererPathJson",
+          "routes.js": "apiV1ClinicsSaveRedirectRoutesJson",
+          "to-created-item.js": "apiV1ClinicsSaveRedirectToCreatedItemJson",
+          "to-fixed-page.js": "apiV1ClinicsSaveRedirectToFixedPageJson",
+          "to-list.js": "apiV1ClinicsSaveRedirectToListJson",
+          "to-show.js": "apiV1ClinicsSaveRedirectToShowJson",
+          "with-validation.js": "apiV1ClinicsSaveRedirectWithValidationJson"
+        }
+      },
+      "routes.js": "routesJson"
+    }
+  }
+}
