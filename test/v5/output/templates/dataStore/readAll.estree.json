@@ -1,0 +1,160 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportSpecifier",
+          "imported": {
+            "type": "Identifier",
+            "name": "readFile"
+          },
+          "local": {
+            "type": "Identifier",
+            "name": "readFile"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "node:fs/promises",
+        "raw": "\"node:fs/promises\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ExportDefaultDeclaration",
+      "declaration": {
+        "type": "FunctionDeclaration",
+        "id": {
+          "type": "Identifier",
+          "name": "readAll"
+        },
+        "expression": false,
+        "generator": false,
+        "async": true,
+        "params": [
+          {
+            "type": "Identifier",
+            "name": "dataFilePath"
+          }
+        ],
+        "body": {
+          "type": "BlockStatement",
+          "body": [
+            {
+              "type": "TryStatement",
+              "block": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "JSON"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "parse"
+                        },
+                        "computed": false,
+                        "optional": false
+                      },
+                      "arguments": [
+                        {
+                          "type": "AwaitExpression",
+                          "argument": {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "Identifier",
+                              "name": "readFile"
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "dataFilePath"
+                              },
+                              {
+                                "type": "Literal",
+                                "value": "utf8",
+                                "raw": "\"utf8\""
+                              }
+                            ],
+                            "optional": false
+                          }
+                        }
+                      ],
+                      "optional": false
+                    }
+                  }
+                ]
+              },
+              "handler": {
+                "type": "CatchClause",
+                "param": {
+                  "type": "Identifier",
+                  "name": "err"
+                },
+                "body": {
+                  "type": "BlockStatement",
+                  "body": [
+                    {
+                      "type": "IfStatement",
+                      "test": {
+                        "type": "BinaryExpression",
+                        "left": {
+                          "type": "ChainExpression",
+                          "expression": {
+                            "type": "MemberExpression",
+                            "object": {
+                              "type": "Identifier",
+                              "name": "err"
+                            },
+                            "property": {
+                              "type": "Identifier",
+                              "name": "code"
+                            },
+                            "computed": false,
+                            "optional": true
+                          }
+                        },
+                        "operator": "===",
+                        "right": {
+                          "type": "Literal",
+                          "value": "ENOENT",
+                          "raw": "\"ENOENT\""
+                        }
+                      },
+                      "consequent": {
+                        "type": "ReturnStatement",
+                        "argument": {
+                          "type": "ArrayExpression",
+                          "elements": []
+                        }
+                      },
+                      "alternate": null
+                    },
+                    {
+                      "type": "ThrowStatement",
+                      "argument": {
+                        "type": "Identifier",
+                        "name": "err"
+                      }
+                    }
+                  ]
+                }
+              },
+              "finalizer": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sourceType": "module"
+}

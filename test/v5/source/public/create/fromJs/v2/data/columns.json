@@ -1,0 +1,22 @@
+[
+    {
+        "key": "patientName",
+        "field": "patientName",
+        "columnName": "patientName",
+        "label": "patientName",
+        "type": "text",
+        "dataType": "string",
+        "placeholder": "Enter patientName...",
+        "isVisible": true
+    },
+    {
+        "key": "mobile",
+        "field": "mobile",
+        "columnName": "mobile",
+        "label": "mobile",
+        "type": "text",
+        "dataType": "string",
+        "placeholder": "Enter mobile...",
+        "isVisible": true
+    }
+]
