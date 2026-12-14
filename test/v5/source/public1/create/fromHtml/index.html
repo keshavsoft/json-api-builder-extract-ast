@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From HTML — Save &amp; Redirect Catalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; }
+        .menu-card { transition: transform .15s ease, box-shadow .15s ease; }
+        .menu-card:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08); }
+    </style>
+</head>
+
+<body>
+    <main class="container py-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+            <div>
+                <h1 class="h3 mb-1">From HTML — Save &amp; Redirect Patterns</h1>
+                <p class="text-muted mb-0">Each page pairs one static HTML <code>&lt;form&gt;</code> with one single-task backend endpoint.</p>
+            </div>
+            <div class="d-flex gap-2">
+                <a class="btn btn-outline-secondary" href="../">&larr; Create Modes</a>
+                <a class="btn btn-outline-primary" href="/show/">Show Table</a>
+                <a class="btn btn-outline-dark" href="/api/v1/clinics/show" target="_blank" rel="noopener">View Saved JSON</a>
+            </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h5 mb-0">1. Direct Saves</h2>
+                            <span class="badge text-bg-primary">6 Patterns</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">How pure HTML forms send data (JSON, FormData, URL-Encoded, Native) and receive direct responses (201 JSON, 201 HTML, 204 Empty).</p>
+                        <a class="btn btn-sm btn-primary align-self-start" href="./save/">Open Direct Saves &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 menu-card border-success">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h5 mb-0">2. Post-Save Redirects</h2>
+                            <span class="badge text-bg-success">7 Patterns · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">What happens after saving: server-driven <code>303</code> redirects to Show Table, List, Created Item, Fixed Page, Referer, or Validation.</p>
+                        <a class="btn btn-sm btn-success align-self-start" href="./redirects/">Open Redirect Flows &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-4">
+        <div class="d-flex gap-2 align-items-center">
+            <span class="text-muted small">Legacy pages:</span>
+            <a class="btn btn-sm btn-outline-secondary" href="./v1/">v1</a>
+            <a class="btn btn-sm btn-outline-secondary" href="./v2/">v2</a>
+        </div>
+    </main>
+</body>
+
+</html>

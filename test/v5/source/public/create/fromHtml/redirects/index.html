@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From HTML — Redirect Flows</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; }
+        .menu-card { transition: transform .15s ease, box-shadow .15s ease; }
+        .menu-card:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08); }
+    </style>
+</head>
+
+<body>
+    <main class="container py-5">
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+            <div>
+                <h1 class="h3 mb-1">From HTML — Post-Save Redirect Flows</h1>
+                <p class="text-muted mb-0">What happens after saving: server-driven <code>303</code> redirects with zero frontend JavaScript.</p>
+            </div>
+            <div class="d-flex gap-2">
+                <a class="btn btn-outline-secondary" href="../">&larr; From HTML Menu</a>
+                <a class="btn btn-outline-primary" href="/show/">Show Table</a>
+                <a class="btn btn-outline-dark" href="/api/v1/clinics/show" target="_blank" rel="noopener">View Saved JSON</a>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card border-success">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect to Show Table</h2>
+                            <span class="badge text-bg-success">303 /show/ · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects straight to <code>/show/</code> with zero frontend JavaScript.</p>
+                        <code class="small mb-2">POST /save-redirect/to-show</code>
+                        <a class="btn btn-sm btn-success align-self-start" href="./redirect-to-show/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect to List</h2>
+                            <span class="badge text-bg-success">303 · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects to the clinics list view.</p>
+                        <code class="small mb-2">POST /save-redirect/to-list</code>
+                        <a class="btn btn-sm btn-success align-self-start" href="./redirect-to-list/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect to Created Item</h2>
+                            <span class="badge text-bg-primary">303 · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects to the newly created record's page.</p>
+                        <code class="small mb-2">POST /save-redirect/to-created-item</code>
+                        <a class="btn btn-sm btn-primary align-self-start" href="./redirect-to-created-item/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect to Fixed Page</h2>
+                            <span class="badge text-bg-info">303 · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects to a fixed confirmation or target URL.</p>
+                        <code class="small mb-2">POST /save-redirect/to-fixed-page</code>
+                        <a class="btn btn-sm btn-info text-white align-self-start" href="./redirect-to-fixed-page/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect Back to Referer</h2>
+                            <span class="badge text-bg-secondary">303 · Zero JS</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects back to the referring page.</p>
+                        <code class="small mb-2">POST /save-redirect/back-to-referer</code>
+                        <a class="btn btn-sm btn-secondary align-self-start" href="./redirect-back-to-referer/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect Back with ID</h2>
+                            <span class="badge text-bg-secondary">303 ?id=...</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Saves and redirects back with the created record ID in query params.</p>
+                        <code class="small mb-2">POST /save-redirect/back-with-id</code>
+                        <a class="btn btn-sm btn-secondary align-self-start" href="./redirect-back-with-id/">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 menu-card">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 mb-0">Redirect with Validation</h2>
+                            <span class="badge text-bg-warning">303 + Errors</span>
+                        </div>
+                        <p class="text-muted small flex-grow-1">Validates input server-side and redirects with error feedback if invalid.</p>
+                        <code class="small mb-2">POST /save-redirect/with-validation</code>
+                        <a class="btn btn-sm btn-warning align-self-start" href="./redirect-with-validation/">Open</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

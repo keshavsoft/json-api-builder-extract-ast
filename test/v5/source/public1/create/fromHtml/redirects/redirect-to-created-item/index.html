@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From HTML — Redirect to Created Item</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; }
+    </style>
+</head>
+
+<body>
+    <main class="container py-4">
+        <div class="mb-3">
+            <a class="btn btn-sm btn-outline-secondary" href="../">← From HTML Menu</a>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h1 class="h5 mb-0">Save &amp; Redirect to Created Item (303)</h1>
+                <small class="text-muted">Zero JS. Posts to <code>POST /api/v1/clinics/create/redirect-to-created-item</code> and redirects to <code>/api/v1/clinics/:id</code>.</small>
+            </div>
+            <div class="card-body">
+                <form id="clinic-form" action="/api/v1/clinics/create/redirect-to-created-item" method="POST" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="patientName" class="form-label">patientName</label>
+                        <input type="text" class="form-control" id="patientName" name="patientName" placeholder="Enter patientName..." required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mobile" class="form-label">mobile</label>
+                        <input type="text" class="form-control" id="mobile" name="mobile" placeholder="Enter mobile...">
+                    </div>
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="reset" class="btn btn-outline-secondary">Reset</button>
+                        <button type="submit" class="btn btn-secondary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
