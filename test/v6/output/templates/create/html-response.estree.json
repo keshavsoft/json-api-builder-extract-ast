@@ -1,0 +1,473 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "local": {
+            "type": "Identifier",
+            "name": "resolveFile"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "../dataStore/resolveFile.js",
+        "raw": "\"../dataStore/resolveFile.js\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "ImportDeclaration",
+      "specifiers": [
+        {
+          "type": "ImportDefaultSpecifier",
+          "local": {
+            "type": "Identifier",
+            "name": "append"
+          }
+        }
+      ],
+      "source": {
+        "type": "Literal",
+        "value": "../dataStore/append.js",
+        "raw": "\"../dataStore/append.js\""
+      },
+      "attributes": []
+    },
+    {
+      "type": "FunctionDeclaration",
+      "id": {
+        "type": "Identifier",
+        "name": "escapeHtml"
+      },
+      "expression": false,
+      "generator": false,
+      "async": false,
+      "params": [
+        {
+          "type": "Identifier",
+          "name": "text"
+        }
+      ],
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ReturnStatement",
+            "argument": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "CallExpression",
+                          "callee": {
+                            "type": "MemberExpression",
+                            "object": {
+                              "type": "CallExpression",
+                              "callee": {
+                                "type": "Identifier",
+                                "name": "String"
+                              },
+                              "arguments": [
+                                {
+                                  "type": "LogicalExpression",
+                                  "left": {
+                                    "type": "Identifier",
+                                    "name": "text"
+                                  },
+                                  "operator": "??",
+                                  "right": {
+                                    "type": "Literal",
+                                    "value": "",
+                                    "raw": "\"\""
+                                  }
+                                }
+                              ],
+                              "optional": false
+                            },
+                            "property": {
+                              "type": "Identifier",
+                              "name": "replaceAll"
+                            },
+                            "computed": false,
+                            "optional": false
+                          },
+                          "arguments": [
+                            {
+                              "type": "Literal",
+                              "value": "&",
+                              "raw": "\"&\""
+                            },
+                            {
+                              "type": "Literal",
+                              "value": "&amp;",
+                              "raw": "\"&amp;\""
+                            }
+                          ],
+                          "optional": false
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "replaceAll"
+                        },
+                        "computed": false,
+                        "optional": false
+                      },
+                      "arguments": [
+                        {
+                          "type": "Literal",
+                          "value": "<",
+                          "raw": "\"<\""
+                        },
+                        {
+                          "type": "Literal",
+                          "value": "&lt;",
+                          "raw": "\"&lt;\""
+                        }
+                      ],
+                      "optional": false
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "replaceAll"
+                    },
+                    "computed": false,
+                    "optional": false
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": ">",
+                      "raw": "\">\""
+                    },
+                    {
+                      "type": "Literal",
+                      "value": "&gt;",
+                      "raw": "\"&gt;\""
+                    }
+                  ],
+                  "optional": false
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "replaceAll"
+                },
+                "computed": false,
+                "optional": false
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "\"",
+                  "raw": "'\"'"
+                },
+                {
+                  "type": "Literal",
+                  "value": "&quot;",
+                  "raw": "\"&quot;\""
+                }
+              ],
+              "optional": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "ExportDefaultDeclaration",
+      "declaration": {
+        "type": "FunctionDeclaration",
+        "id": {
+          "type": "Identifier",
+          "name": "createHtmlResponse"
+        },
+        "expression": false,
+        "generator": false,
+        "async": false,
+        "params": [
+          {
+            "type": "Identifier",
+            "name": "input"
+          }
+        ],
+        "body": {
+          "type": "BlockStatement",
+          "body": [
+            {
+              "type": "VariableDeclaration",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "Identifier",
+                    "name": "dataFilePath"
+                  },
+                  "init": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "Identifier",
+                      "name": "resolveFile"
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "input"
+                      }
+                    ],
+                    "optional": false
+                  }
+                }
+              ],
+              "kind": "const"
+            },
+            {
+              "type": "ReturnStatement",
+              "argument": {
+                "type": "ArrowFunctionExpression",
+                "id": null,
+                "expression": false,
+                "generator": false,
+                "async": true,
+                "params": [
+                  {
+                    "type": "Identifier",
+                    "name": "c"
+                  }
+                ],
+                "body": {
+                  "type": "BlockStatement",
+                  "body": [
+                    {
+                      "type": "VariableDeclaration",
+                      "declarations": [
+                        {
+                          "type": "VariableDeclarator",
+                          "id": {
+                            "type": "Identifier",
+                            "name": "row"
+                          },
+                          "init": {
+                            "type": "AwaitExpression",
+                            "argument": {
+                              "type": "CallExpression",
+                              "callee": {
+                                "type": "MemberExpression",
+                                "object": {
+                                  "type": "MemberExpression",
+                                  "object": {
+                                    "type": "Identifier",
+                                    "name": "c"
+                                  },
+                                  "property": {
+                                    "type": "Identifier",
+                                    "name": "req"
+                                  },
+                                  "computed": false,
+                                  "optional": false
+                                },
+                                "property": {
+                                  "type": "Identifier",
+                                  "name": "parseBody"
+                                },
+                                "computed": false,
+                                "optional": false
+                              },
+                              "arguments": [],
+                              "optional": false
+                            }
+                          }
+                        }
+                      ],
+                      "kind": "const"
+                    },
+                    {
+                      "type": "VariableDeclaration",
+                      "declarations": [
+                        {
+                          "type": "VariableDeclarator",
+                          "id": {
+                            "type": "Identifier",
+                            "name": "created"
+                          },
+                          "init": {
+                            "type": "AwaitExpression",
+                            "argument": {
+                              "type": "CallExpression",
+                              "callee": {
+                                "type": "Identifier",
+                                "name": "append"
+                              },
+                              "arguments": [
+                                {
+                                  "type": "Identifier",
+                                  "name": "dataFilePath"
+                                },
+                                {
+                                  "type": "Identifier",
+                                  "name": "row"
+                                }
+                              ],
+                              "optional": false
+                            }
+                          }
+                        }
+                      ],
+                      "kind": "const"
+                    },
+                    {
+                      "type": "ReturnStatement",
+                      "argument": {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "c"
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "html"
+                          },
+                          "computed": false,
+                          "optional": false
+                        },
+                        "arguments": [
+                          {
+                            "type": "TemplateLiteral",
+                            "expressions": [
+                              {
+                                "type": "CallExpression",
+                                "callee": {
+                                  "type": "Identifier",
+                                  "name": "escapeHtml"
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "MemberExpression",
+                                    "object": {
+                                      "type": "Identifier",
+                                      "name": "created"
+                                    },
+                                    "property": {
+                                      "type": "Identifier",
+                                      "name": "id"
+                                    },
+                                    "computed": false,
+                                    "optional": false
+                                  }
+                                ],
+                                "optional": false
+                              },
+                              {
+                                "type": "CallExpression",
+                                "callee": {
+                                  "type": "Identifier",
+                                  "name": "escapeHtml"
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "MemberExpression",
+                                    "object": {
+                                      "type": "Identifier",
+                                      "name": "created"
+                                    },
+                                    "property": {
+                                      "type": "Identifier",
+                                      "name": "patientName"
+                                    },
+                                    "computed": false,
+                                    "optional": false
+                                  }
+                                ],
+                                "optional": false
+                              },
+                              {
+                                "type": "CallExpression",
+                                "callee": {
+                                  "type": "Identifier",
+                                  "name": "escapeHtml"
+                                },
+                                "arguments": [
+                                  {
+                                    "type": "MemberExpression",
+                                    "object": {
+                                      "type": "Identifier",
+                                      "name": "created"
+                                    },
+                                    "property": {
+                                      "type": "Identifier",
+                                      "name": "mobile"
+                                    },
+                                    "computed": false,
+                                    "optional": false
+                                  }
+                                ],
+                                "optional": false
+                              }
+                            ],
+                            "quasis": [
+                              {
+                                "type": "TemplateElement",
+                                "value": {
+                                  "raw": "<!doctype html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\"><title>Clinic Saved</title></head>\n<body>\n  <h1>Saved Clinic Record</h1>\n  <p>ID: ",
+                                  "cooked": "<!doctype html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\"><title>Clinic Saved</title></head>\n<body>\n  <h1>Saved Clinic Record</h1>\n  <p>ID: "
+                                },
+                                "tail": false
+                              },
+                              {
+                                "type": "TemplateElement",
+                                "value": {
+                                  "raw": "</p>\n  <p>Patient Name: ",
+                                  "cooked": "</p>\n  <p>Patient Name: "
+                                },
+                                "tail": false
+                              },
+                              {
+                                "type": "TemplateElement",
+                                "value": {
+                                  "raw": "</p>\n  <p>Mobile: ",
+                                  "cooked": "</p>\n  <p>Mobile: "
+                                },
+                                "tail": false
+                              },
+                              {
+                                "type": "TemplateElement",
+                                "value": {
+                                  "raw": "</p>\n  <a href=\"/create/fromHtml/save-html-response/\">Back</a>\n</body>\n</html>",
+                                  "cooked": "</p>\n  <a href=\"/create/fromHtml/save-html-response/\">Back</a>\n</body>\n</html>"
+                                },
+                                "tail": true
+                              }
+                            ]
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 201,
+                            "raw": "201"
+                          }
+                        ],
+                        "optional": false
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sourceType": "module"
+}

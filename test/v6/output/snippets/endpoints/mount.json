@@ -1,0 +1,41 @@
+{
+  "type": "ExpressionStatement",
+  "expression": {
+    "type": "CallExpression",
+    "callee": {
+      "type": "MemberExpression",
+      "object": {
+        "type": "Identifier",
+        "name": "routes"
+      },
+      "property": {
+        "type": "Identifier",
+        "name": "__METHOD__"
+      },
+      "computed": false,
+      "optional": false
+    },
+    "arguments": [
+      {
+        "type": "Literal",
+        "value": "__ROUTE_PATH__",
+        "raw": "\"__ROUTE_PATH__\""
+      },
+      {
+        "type": "CallExpression",
+        "callee": {
+          "type": "Identifier",
+          "name": "__LOCAL_NAME__"
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "input"
+          }
+        ],
+        "optional": false
+      }
+    ],
+    "optional": false
+  }
+}

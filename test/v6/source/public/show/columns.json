@@ -1,0 +1,20 @@
+[
+  {
+    "columnName": "patientName",
+    "label": "patientName",
+    "type": "text",
+    "width": "260px"
+  },
+  {
+    "columnName": "mobile",
+    "label": "mobile",
+    "type": "text",
+    "width": "180px"
+  },
+  {
+    "columnName": "id",
+    "label": "id",
+    "type": "text",
+    "width": "120px"
+  }
+]

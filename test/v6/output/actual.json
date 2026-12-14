@@ -1,0 +1,38 @@
+{
+  "api": {
+    "routes.js": "routesJson",
+    "v1": {
+      "clinics": {
+        "create": {
+          "formdata.js": "createFormdataJson",
+          "html-response.js": "createHtmlResponseJson",
+          "json.js": "createJsonJson",
+          "no-content.js": "createNoContentJson",
+          "redirect-back-to-referer.js": "createRedirectBackToRefererJson",
+          "redirect-back-with-id.js": "createRedirectBackWithIdJson",
+          "redirect-to-fixed-page.js": "createRedirectToFixedPageJson",
+          "redirect-to-list.js": "createRedirectToListJson",
+          "redirect-to-show.js": "createRedirectToShowJson",
+          "redirect-with-validation.js": "createRedirectWithValidationJson",
+          "refererPath.js": "createRefererPathJson",
+          "routes.js": "createRoutesJson",
+          "urlencoded.js": "createUrlencodedJson"
+        },
+        "dataStore": {
+          "append.js": "dataStoreAppendJson",
+          "readAll.js": "dataStoreReadAllJson",
+          "resolveFile.js": "dataStoreResolveFileJson",
+          "writeAll.js": "dataStoreWriteAllJson"
+        },
+        "end-points.js": "endPointsJson",
+        "show": {
+          "all.js": "showAllJson",
+          "count.js": "showCountJson",
+          "routes.js": "showRoutesJson"
+        }
+      },
+      "routes.js": "routesJson"
+    }
+  },
+  "app.js": "appJson"
+}

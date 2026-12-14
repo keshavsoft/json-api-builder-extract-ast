@@ -1,0 +1,139 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Clinics API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/clinics/create/json": {
+      "post": {
+        "operationId": "json",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/formdata": {
+      "post": {
+        "operationId": "formdata",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/urlencoded": {
+      "post": {
+        "operationId": "urlencoded",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/no-content": {
+      "post": {
+        "operationId": "noContent",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/html-response": {
+      "post": {
+        "operationId": "htmlResponse",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-to-fixed-page": {
+      "post": {
+        "operationId": "redirectToFixedPage",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-back-to-referer": {
+      "post": {
+        "operationId": "redirectBackToReferer",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-back-with-id": {
+      "post": {
+        "operationId": "redirectBackWithId",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-to-list": {
+      "post": {
+        "operationId": "redirectToList",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-to-show": {
+      "post": {
+        "operationId": "redirectToShow",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/create/redirect-with-validation": {
+      "post": {
+        "operationId": "redirectWithValidation",
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/show": {
+      "get": {
+        "operationId": "all",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/clinics/show/count": {
+      "get": {
+        "operationId": "count",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
